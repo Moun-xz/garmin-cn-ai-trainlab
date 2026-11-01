@@ -90,13 +90,15 @@ MCP 服务配置写进 `~/.workbuddy/mcp.json`（Claude Desktop 是 `claude_desk
 {
   "mcpServers": {
     "garmin-cn": {
-      "command": "D:/Garmin/trainlab/.venv/Scripts/python.exe",
-      "args": ["D:/Garmin/trainlab/mcp_server.py"],
+      "command": "/绝对路径/到本项目/.venv/bin/python",
+      "args": ["/绝对路径/到本项目/mcp_server.py"],
       "env": { "PYTHONUTF8": "1" }
     }
   }
 }
 ```
+
+> Windows 下把 `command` 换成 `D:/你的路径/.venv/Scripts/python.exe`，路径用正斜杠可以省掉转义。
 
 > **写完必须完全重启客户端**（不是关窗口，是从托盘退出）。本地 MCP 不会出现在「连接器市场」里，它在设置页的 MCP Servers 区块，需要手动信任一次。
 

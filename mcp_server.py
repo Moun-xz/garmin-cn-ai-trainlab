@@ -59,8 +59,9 @@ def _client():
     has_token = sync.tokens_exist()
     if not has_token and not os.getenv("GARMIN_EMAIL"):
         raise RuntimeError(
-            "还没有登录凭证。请先在终端运行一次：\n"
-            "  cd D:/Garmin/trainlab && .venv/Scripts/python.exe sync.py --login\n"
+            "还没有登录凭证。请先在项目目录下运行一次：\n"
+            "  python sync.py --login\n"
+            "（Windows 用 .venv\\Scripts\\python.exe sync.py --login）\n"
             "登录成功后本服务就能用了。"
         )
     return sync.build_client(allow_prompt=False)

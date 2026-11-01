@@ -1,8 +1,8 @@
 {
   "mcpServers": {
     "garmin-cn": {
-      "command": "D:/Garmin/trainlab/.venv/Scripts/python.exe",
-      "args": ["D:/Garmin/trainlab/mcp_server.py"],
+      "command": "/绝对路径/到本项目/.venv/bin/python",
+      "args": ["/绝对路径/到本项目/mcp_server.py"],
       "env": {
         "PYTHONUTF8": "1"
       }
