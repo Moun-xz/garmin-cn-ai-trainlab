@@ -1,0 +1,3 @@
+garminconnect>=0.3.20
+mcp>=2.3.0
+python-dotenv>=1.0.0
